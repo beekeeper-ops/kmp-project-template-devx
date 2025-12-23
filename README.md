@@ -123,3 +123,8 @@ Please follow our [Contributing Guidelines](CONTRIBUTING.md) for detailed inform
 ## 📄 License
 
 This project is licensed under the [Mozilla Public License 2.0](LICENSE)
+
+## About This Fork
+
+This repository is a fork of the [openMF KMP project template](https://github.com/openMF/kmp-project-template).  
+See [UPSTREAM.md](./UPSTREAM.md) for details on the upstream relationship.

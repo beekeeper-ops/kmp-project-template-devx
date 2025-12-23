@@ -1,0 +1,24 @@
+# Brewfile for KMP DevX
+
+# Java & JDK management
+brew "jenv"                      # Manage multiple Java versions
+brew "openjdk@17"               # Safe default for Android/KMP
+
+# Kotlin CLI tools
+brew "kotlin"
+
+# Android
+# brew "android-commandlinetools" # deprecated
+# brew "android-platform-tools" # update to cask brew install --cask android-platform-tools
+
+# iOS tooling
+brew "xcodegen"
+
+# Formatting & linting
+brew "ktlint"
+brew "detekt"
+
+# Utilities
+brew "jq"
+brew "yq"
+brew "direnv"                    # Optional for per-project env
